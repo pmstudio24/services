@@ -16,7 +16,7 @@
   const themePreference = matchMedia('(prefers-color-scheme: light)');
   const themeKey = 'pmstudio-services-theme';
   const paletteKey = 'pmstudio-services-palette';
-  const palettes = ['iris', 'lagoon', 'ember'];
+  const palettes = ['iris', 'lagoon', 'ember', 'dune', 'orchid'];
   let selectedTheme;
   let selectedPalette = 'iris';
   try {
@@ -89,6 +89,32 @@
   --line: #e5c5cd; --edge: #ab7589; --focus: #8a3150; --nav: #fff6f4f2;
   --dots: #97657837; --blue-glow: #fac9d9a8; --violet-glow: #ffe0bfa8;
 }
+:root[data-palette="dune"] {
+  --bg: #1c170d; --surface: #282011; --surface-2: #3b2f18;
+  --ink: #fff6e3; --muted: #dfcbaa; --accent: #f4ca70; --violet: #f4e8ac;
+  --line: #635035; --edge: #927846; --focus: #f4ca70; --nav: #1c170df2;
+  --dots: #9b774c49; --blue-glow: #8c6b2c62; --violet-glow: #7b69374e;
+  --cta-start: #f7c972; --cta-end: #fae9ae; --cta-ink: #33250f;
+}
+:root[data-palette="dune"][data-theme="light"] {
+  --bg: #fcf7eb; --surface: #fffdf6; --surface-2: #f4ecd8;
+  --ink: #30250f; --muted: #624e2d; --accent: #754409; --violet: #6e5518;
+  --line: #e2d2ae; --edge: #a2895c; --focus: #754409; --nav: #fcf7ebf2;
+  --dots: #9b774c39; --blue-glow: #f8dda8aa; --violet-glow: #f6e9bca8;
+}
+:root[data-palette="orchid"] {
+  --bg: #180f23; --surface: #241731; --surface-2: #372245;
+  --ink: #faf2ff; --muted: #dcc4e9; --accent: #e4b5ff; --violet: #f9b9df;
+  --line: #5b416d; --edge: #89669d; --focus: #e4b5ff; --nav: #180f23f2;
+  --dots: #8b5f9c49; --blue-glow: #6c389566; --violet-glow: #91447855;
+  --cta-start: #e1b6ff; --cta-end: #f8bbdf; --cta-ink: #341744;
+}
+:root[data-palette="orchid"][data-theme="light"] {
+  --bg: #fbf4ff; --surface: #fffbff; --surface-2: #f3e6fa;
+  --ink: #35203f; --muted: #65456f; --accent: #71358a; --violet: #842e66;
+  --line: #dfc8e9; --edge: #a780b3; --focus: #71358a; --nav: #fbf4fff2;
+  --dots: #90649b38; --blue-glow: #e7c8f7aa; --violet-glow: #f8cae3aa;
+}
 *, *::before, *::after { box-sizing: border-box; }
 html { scroll-behavior: smooth; scroll-padding-top: 6rem; }
 body { margin: 0; background: var(--bg); color: var(--ink); }
@@ -117,7 +143,12 @@ a:focus-visible, button:focus-visible, select:focus-visible, summary:focus-visib
 .palette-control { display: flex; align-items: center; gap: .5rem; padding-inline: .55rem; border: 1px solid var(--edge); border-radius: .7rem; background: var(--surface); }
 .palette-control::before { content: ""; width: .9rem; height: .9rem; flex: none; border-radius: 50%; background: linear-gradient(135deg,var(--cta-start),var(--cta-end)); border: 1px solid var(--edge); }
 .palette-control select { min-height: 2.65rem; font: inherit; font-weight: 650; color: var(--ink); background: var(--surface); border: 0; cursor: pointer; }
-.palette-control select:focus-visible { outline-offset: 0; }
+.palette-control { position: relative; }
+.palette-control select { background: transparent; }
+@supports selector(:has(*)) {
+  .palette-control select:focus-visible { outline: none; }
+  .palette-control:has(select:focus-visible) { outline: 2px solid var(--focus); outline-offset: 3px; }
+}
 .theme[aria-pressed="true"] { background: var(--surface-2); border-color: var(--accent); }
 .theme:hover { background: var(--surface-2); color: var(--ink); }
 .theme-icon { color: var(--accent); font-size: 1.15rem; line-height: 1; }
@@ -228,6 +259,8 @@ details p { padding: 0 1rem 1rem; color: var(--muted); }
           <option value="iris">Iris</option>
           <option value="lagoon">Lagoon</option>
           <option value="ember">Ember</option>
+          <option value="dune">Dune</option>
+          <option value="orchid">Orchid</option>
         </select>
       </div>
       <button id="theme-toggle" class="theme" type="button" aria-pressed="false" hidden><span class="theme-icon" aria-hidden="true">☾</span><span class="theme-label">Light mode</span></button>
@@ -372,7 +405,8 @@ details p { padding: 0 1rem 1rem; color: var(--muted); }
       <div>
         <p>Share your goal, must-have features and target launch date. If you already have a website or store, include the link.</p>
         <div class="actions">
-          <a class="button button-primary" href="mailto:rkmagento24@gmail.com?subject=Project%20enquiry">Email PM Studio</a>
+          <a class="button button-primary" href="https://docs.google.com/forms/d/e/1FAIpQLScE4jjuICxN4oG-Kv2rb4BSWSVf3HDPZnLkSil6avuXmvaCjA/viewform">Send a project enquiry</a>
+          <a class="button button-quiet" href="mailto:rkmagento24@gmail.com?subject=Project%20enquiry">Email PM Studio</a>
         </div>
         <address class="contact-address">
           <a href="mailto:rkmagento24@gmail.com">rkmagento24@gmail.com</a>
