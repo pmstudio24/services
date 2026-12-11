@@ -211,8 +211,6 @@ details p { padding: 0 1rem 1rem; color: var(--muted); }
 .contact { padding-bottom: clamp(2.5rem,6vw,5rem); }
 .contact-grid { display: grid; grid-template-columns: minmax(0,1fr) minmax(0,.9fr); align-items: center; gap: 1.5rem 3rem; padding: clamp(1.4rem,5vw,4.5rem); border-radius: 1.35rem; border: 1px solid var(--edge); background: radial-gradient(ellipse at 10% 0,var(--blue-glow),transparent 60%),radial-gradient(ellipse at 100% 100%,var(--violet-glow),transparent 68%),var(--surface); }
 .contact p { margin-bottom: 1rem; color: var(--muted); }
-.contact-address { display: block; font-style: normal; margin-top: .75rem; overflow-wrap: anywhere; }
-.contact-address a { color: var(--accent); text-underline-offset: .2em; display: inline-flex; align-items: center; min-height: 2.75rem; }
 .footer { border-top: 1px solid var(--line); color: var(--muted); }
 .footer .wrap { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: .4rem 1.2rem; padding-block: 1rem; }
 .footer a { display: inline-flex; align-items: center; min-height: 2.75rem; }
@@ -248,10 +246,10 @@ details p { padding: 0 1rem 1rem; color: var(--muted); }
 </style>
 </head>
 <body>
-<a class="skip button" href="#main">Skip to content</a>
+<a class="skip button" href="#main">Skip to Content</a>
 <header class="topbar">
   <nav class="site-nav wrap" aria-label="Main navigation">
-    <a class="brand" href="./" aria-label="PM PM Studio home"><span class="brand-mark" aria-hidden="true">PM</span> PM Studio</a>
+    <a class="brand" href="./"><span class="brand-mark" aria-hidden="true">PM</span> PM Studio</a>
     <div class="nav-links"><a href="#packages">Packages</a><a href="#faq">FAQ</a><a href="#contact">Contact</a></div>
     <div id="appearance" class="appearance" hidden>
       <div class="palette-control">
@@ -263,7 +261,7 @@ details p { padding: 0 1rem 1rem; color: var(--muted); }
           <option value="orchid">Orchid</option>
         </select>
       </div>
-      <button id="theme-toggle" class="theme" type="button" aria-pressed="false" hidden><span class="theme-icon" aria-hidden="true">☾</span><span class="theme-label">Light mode</span></button>
+      <button id="theme-toggle" class="theme" type="button" aria-pressed="false" hidden><span class="theme-icon" aria-hidden="true">☾</span><span class="theme-label">Light Mode</span></button>
     </div>
   </nav>
 </header>
@@ -272,15 +270,15 @@ details p { padding: 0 1rem 1rem; color: var(--muted); }
     <div class="hero wrap">
       <div class="hero-copy">
         <span class="eyebrow">PM Studio · Web and app development</span>
-        <h1 id="page-title">Websites, apps <span class="gradient">&amp; online stores.</span></h1>
+        <h1 id="page-title">Websites, Apps <span class="gradient">&amp; Online Stores</span></h1>
         <p>PM Studio designs and builds websites, Android apps and e-commerce systems, with a clear scope before development starts.</p>
         <div class="actions">
-          <a class="button button-primary" href="#packages">Compare packages</a>
-          <a class="button button-quiet" href="#contact">Discuss your project</a>
+          <a class="button button-primary" href="#packages">Compare Packages</a>
+          <a class="button button-quiet" href="#contact">Discuss Your Project</a>
         </div>
       </div>
       <section class="project-panel" aria-labelledby="project-panel-title">
-        <h2 id="project-panel-title">What are you building?</h2>
+        <h2 id="project-panel-title">What Are You Building?</h2>
         <div class="routes">
           <a class="route" href="#websites">
             <span class="route-icon"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="M3 9h18m-14 4h5"/></svg></span>
@@ -289,12 +287,12 @@ details p { padding: 0 1rem 1rem; color: var(--muted); }
           </a>
           <a class="route" href="#android">
             <span class="route-icon"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="7" y="3" width="10" height="18" rx="2"/><path d="M11 17h2"/></svg></span>
-            <span class="route-description"><strong>Android app</strong><small>Offline, online or shopping</small></span>
+            <span class="route-description"><strong>Android App</strong><small>Offline, online or shopping</small></span>
             <span class="route-price"><span>From</span>₹24,999</span>
           </a>
           <a class="route" href="#commerce">
             <span class="route-icon"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 8h14l1 12H4L5 8Zm4 1V7a3 3 0 0 1 6 0v2"/></svg></span>
-            <span class="route-description"><strong>Online store</strong><small>Storefronts and web + app builds</small></span>
+            <span class="route-description"><strong>Online Store</strong><small>Storefronts and web + app builds</small></span>
             <span class="route-price"><span>From</span>₹94,999</span>
           </a>
         </div>
@@ -302,96 +300,96 @@ details p { padding: 0 1rem 1rem; color: var(--muted); }
     </div>
   </section>
   <section id="packages" class="pricing wrap" aria-labelledby="packages-title">
-    <h2 id="packages-title">Services &amp; pricing</h2>
+    <h2 id="packages-title">Services &amp; Pricing</h2>
     <p class="lede">Compare starting development fees in INR. We’ll confirm the scope, timeline and any third-party costs before work starts.</p>
     <nav class="jump-links" aria-label="Package categories">
-      <a href="#websites">Websites</a><a href="#android">Android apps</a><a href="#commerce">E-commerce &amp; custom</a>
+      <a href="#websites">Websites</a><a href="#android">Android Apps</a><a href="#commerce">E-commerce &amp; Custom</a>
     </nav>
     <section id="websites" class="category" aria-labelledby="websites-title">
       <div class="category-heading"><h3 id="websites-title">Websites</h3><p>Launch a landing page, publish a business site or manage your site content from an admin panel.</p></div>
       <div class="plan-grid"><article class="plan">
-          <h4>One-page website</h4>
+          <h4>One-Page Website</h4>
           <p class="intro">A fast landing page for one clear offer.</p>
           <p class="price"><span>Starting at</span><strong>₹11,999</strong></p>
           <ul><li>Responsive page with basic SEO and motion</li><li>Contact and enquiry links</li><li>Static build with 30 days of bug-fix support</li></ul>
           <p class="timing">Est. 3–5 working days</p>
-          <a class="button button-outline" href="mailto:rkmagento24@gmail.com?subject=Project%20enquiry%20%7C%20One-page%20website" aria-label="Enquire about One-page website">Enquire</a>
+          <a class="button button-outline" href="mailto:rkmagento24@gmail.com?subject=Project%20Enquiry%20%7C%20One-page%20website" aria-label="Enquire about One-Page Website">Enquire</a>
         </article><article class="plan">
-          <h4>Premium animated website</h4>
+          <h4>Premium Animated Website</h4>
           <p class="intro">An expressive landing page for a launch or campaign.</p>
           <p class="price"><span>Starting at</span><strong>₹19,999</strong></p>
           <ul><li>Custom art direction and page layout</li><li>Scroll and interaction animations</li><li>Responsive build with reduced-motion support</li></ul>
           
-          <a class="button button-outline" href="mailto:rkmagento24@gmail.com?subject=Project%20enquiry%20%7C%20Premium%20animated%20website" aria-label="Enquire about Premium animated website">Enquire</a>
+          <a class="button button-outline" href="mailto:rkmagento24@gmail.com?subject=Project%20Enquiry%20%7C%20Premium%20animated%20website" aria-label="Enquire about Premium Animated Website">Enquire</a>
         </article><article class="plan">
-          <h4>Business website</h4>
+          <h4>Business Website</h4>
           <p class="intro">A home for your services, team and enquiries.</p>
           <p class="price"><span>Starting at</span><strong>₹29,999</strong></p>
           <ul><li>Up to 7 responsive pages</li><li>Enquiry form, basic SEO and analytics</li><li>30 days of bug-fix support</li></ul>
           <p class="timing">Est. 7–15 working days</p>
-          <a class="button button-outline" href="mailto:rkmagento24@gmail.com?subject=Project%20enquiry%20%7C%20Business%20website" aria-label="Enquire about Business website">Enquire</a>
+          <a class="button button-outline" href="mailto:rkmagento24@gmail.com?subject=Project%20Enquiry%20%7C%20Business%20website" aria-label="Enquire about Business Website">Enquire</a>
         </article><article class="plan">
-          <h4>Dynamic website</h4>
+          <h4>Dynamic Website</h4>
           <p class="intro">A public-facing website with a private admin panel for editing your pages.</p>
           <p class="price"><span>Starting at</span><strong>₹64,999</strong></p>
           <ul><li>Responsive frontend website with up to 5 editable pages</li><li>Admin panel to manage frontend page content and images</li><li>Admin login, database setup and deployment</li></ul>
           
-          <a class="button button-outline" href="mailto:rkmagento24@gmail.com?subject=Project%20enquiry%20%7C%20Dynamic%20website" aria-label="Enquire about Dynamic website">Enquire</a>
+          <a class="button button-outline" href="mailto:rkmagento24@gmail.com?subject=Project%20Enquiry%20%7C%20Dynamic%20website" aria-label="Enquire about Dynamic Website">Enquire</a>
         </article></div>
     </section>
 <section id="android" class="category" aria-labelledby="android-title">
-      <div class="category-heading"><h3 id="android-title">Android apps</h3><p>Choose an offline utility, a connected app or a dedicated shopping experience.</p></div>
+      <div class="category-heading"><h3 id="android-title">Android Apps</h3><p>Choose an offline utility, a connected app or a dedicated shopping experience.</p></div>
       <div class="plan-grid"><article class="plan">
-          <h4>Offline Android app</h4>
+          <h4>Offline Android App</h4>
           <p class="intro">A focused utility that works without a connection.</p>
           <p class="price"><span>Starting at</span><strong>₹24,999</strong></p>
           <ul><li>Up to 5 simple screens with no database</li><li>Device testing, APK and source code handover</li><li>Play Store submission assistance if you plan to publish</li></ul>
           <p class="timing">Est. 7–15 working days</p>
-          <a class="button button-outline" href="mailto:rkmagento24@gmail.com?subject=Project%20enquiry%20%7C%20Offline%20Android%20app" aria-label="Enquire about Offline Android app">Enquire</a>
+          <a class="button button-outline" href="mailto:rkmagento24@gmail.com?subject=Project%20Enquiry%20%7C%20Offline%20Android%20app" aria-label="Enquire about Offline Android App">Enquire</a>
         </article><article class="plan">
-          <h4>Online Android app</h4>
-          <p class="intro">A connected app with signed-in user experiences.</p>
+          <h4>Online Android App</h4>
+          <p class="intro">An app with user accounts and data that syncs online.</p>
           <p class="price"><span>Starting at</span><strong>₹64,999</strong></p>
           <ul><li>User login and an online database</li><li>Backend setup and sync for one core workflow</li><li>Device testing and Play Store submission assistance</li></ul>
           
-          <a class="button button-outline" href="mailto:rkmagento24@gmail.com?subject=Project%20enquiry%20%7C%20Online%20Android%20app" aria-label="Enquire about Online Android app">Enquire</a>
+          <a class="button button-outline" href="mailto:rkmagento24@gmail.com?subject=Project%20Enquiry%20%7C%20Online%20Android%20app" aria-label="Enquire about Online Android App">Enquire</a>
         </article><article class="plan">
-          <h4>E-commerce Android app</h4>
+          <h4>E-commerce Android App</h4>
           <p class="intro">A mobile storefront for your customers.</p>
           <p class="price"><span>Starting at</span><strong>₹1,19,999</strong></p>
           <ul><li>Catalogue, product details and cart</li><li>Checkout, payments and order history</li><li>Integrates with one compatible existing store API</li><li>Device testing and Play Store submission assistance</li></ul>
           
-          <a class="button button-outline" href="mailto:rkmagento24@gmail.com?subject=Project%20enquiry%20%7C%20E-commerce%20Android%20app" aria-label="Enquire about E-commerce Android app">Enquire</a>
+          <a class="button button-outline" href="mailto:rkmagento24@gmail.com?subject=Project%20Enquiry%20%7C%20E-commerce%20Android%20app" aria-label="Enquire about E-commerce Android App">Enquire</a>
         </article></div>
     </section>
 <section id="commerce" class="category" aria-labelledby="commerce-title">
-      <div class="category-heading"><h3 id="commerce-title">E-commerce &amp; custom</h3><p>Sell online with a web store, connect it to Android or scope a custom system.</p></div>
+      <div class="category-heading"><h3 id="commerce-title">E-commerce &amp; Custom</h3><p>Sell online with a web store, connect it to Android or scope a custom system.</p></div>
       <div class="plan-grid"><article class="plan">
-          <h4>E-commerce website</h4>
+          <h4>E-commerce Website</h4>
           <p class="intro">A complete storefront and order workflow.</p>
           <p class="price"><span>Starting at</span><strong>₹94,999</strong></p>
           <ul><li>Products, stock and customer accounts</li><li>Cart, checkout, one payment gateway and one shipping integration</li><li>Admin dashboard and 60 days of bug-fix support</li></ul>
           <p class="timing">Est. 20–40 working days</p>
-          <a class="button button-outline" href="mailto:rkmagento24@gmail.com?subject=Project%20enquiry%20%7C%20E-commerce%20website" aria-label="Enquire about E-commerce website">Enquire</a>
+          <a class="button button-outline" href="mailto:rkmagento24@gmail.com?subject=Project%20Enquiry%20%7C%20E-commerce%20website" aria-label="Enquire about E-commerce Website">Enquire</a>
         </article><article class="plan featured">
-          <h4>E-commerce website + app</h4>
+          <h4>E-commerce Website + App</h4>
           <p class="intro">A web store and Android app with one backend.</p>
           <p class="price"><span>Starting at</span><strong>₹1,99,999</strong></p>
           <ul><li>Responsive storefront and Android app</li><li>Shared inventory, orders and customer data</li><li>Shared admin, one payment gateway and one shipping integration</li></ul>
           <p class="timing">Est. 45–60 working days</p>
-          <a class="button button-outline" href="mailto:rkmagento24@gmail.com?subject=Project%20enquiry%20%7C%20E-commerce%20website%20%2B%20app" aria-label="Enquire about E-commerce website + app">Enquire</a>
+          <a class="button button-outline" href="mailto:rkmagento24@gmail.com?subject=Project%20Enquiry%20%7C%20E-commerce%20website%20%2B%20app" aria-label="Enquire about E-commerce Website + App">Enquire</a>
         </article><article class="plan">
-          <h4>Custom enterprise solution</h4>
+          <h4>Custom Enterprise Solution</h4>
           <p class="intro">A scoped build for more complex business needs.</p>
           <p class="price"><strong>Request a quote</strong></p>
           <ul><li>Magento and B2B commerce</li><li>ERP and third-party integrations</li><li>Custom workflows and internal tools</li></ul>
           
-          <a class="button button-outline" href="mailto:rkmagento24@gmail.com?subject=Project%20enquiry%20%7C%20Custom%20enterprise%20solution" aria-label="Enquire about Custom enterprise solution">Enquire</a>
+          <a class="button button-outline" href="mailto:rkmagento24@gmail.com?subject=Project%20Enquiry%20%7C%20Custom%20enterprise%20solution" aria-label="Enquire about Custom Enterprise Solution">Enquire</a>
         </article></div>
     </section>
   </section>
   <section id="faq" class="faq wrap" aria-labelledby="faq-title">
-    <h2 id="faq-title">Before you book</h2>
+    <h2 id="faq-title">Before You Book</h2>
     <div>
       <details><summary>What does the starting price cover?</summary><p>Starting prices cover the agreed design, development, testing and launch or handover work. Your quote lists any domain registration and renewal, hosting or cloud usage, paid licences, payment and shipping fees, Play Console fees, ongoing maintenance and applicable GST separately.</p></details>
       <details><summary>When does the delivery estimate start?</summary><p>Estimates are in working days and depend on the agreed scope and when content, access and approvals are ready. We’ll confirm the schedule in your quote.</p></details>
@@ -401,22 +399,19 @@ details p { padding: 0 1rem 1rem; color: var(--muted); }
   </section>
   <section id="contact" class="contact" aria-labelledby="contact-title">
     <div class="contact-grid wrap">
-      <h2 id="contact-title">Tell us what you’re building.</h2>
+      <h2 id="contact-title">Tell Us What You’re Building</h2>
       <div>
         <p>Share your goal, must-have features and target launch date. If you already have a website or store, include the link.</p>
         <div class="actions">
-          <a class="button button-primary" href="https://docs.google.com/forms/d/e/1FAIpQLScE4jjuICxN4oG-Kv2rb4BSWSVf3HDPZnLkSil6avuXmvaCjA/viewform">Send a project enquiry</a>
-          <a class="button button-quiet" href="mailto:rkmagento24@gmail.com?subject=Project%20enquiry">Email PM Studio</a>
+          <a class="button button-primary" href="https://docs.google.com/forms/d/e/1FAIpQLScE4jjuICxN4oG-Kv2rb4BSWSVf3HDPZnLkSil6avuXmvaCjA/viewform">Send a Project Enquiry</a>
+          <a class="button button-quiet" href="mailto:rkmagento24@gmail.com?subject=Project%20Enquiry">Email PM Studio</a>
         </div>
-        <address class="contact-address">
-          <a href="mailto:rkmagento24@gmail.com">rkmagento24@gmail.com</a>
-        </address>
       </div>
     </div>
   </section>
 </main>
 <footer class="footer">
-  <div class="wrap"><span>PM Studio</span><a href="#main">Back to top</a></div>
+  <div class="wrap"><span>PM Studio</span><a href="#main">Back to Top</a></div>
 </footer>
 <script>
   const themeButton = document.getElementById('theme-toggle');
